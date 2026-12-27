@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# FFmpeg binaries, installed by setup-ffmpeg.ps1
+/Speechtotext/tools/ffmpeg/
+
+# Build output
+/Speechtotext/bin/
+/Speechtotext/obj/
+/publish/
